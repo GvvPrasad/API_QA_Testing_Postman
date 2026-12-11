@@ -1,0 +1,7 @@
+case,email,password,expectedStatus
+alice valid,alice@example.com,alice-pass,200
+admin valid,admin@example.com,admin-pass,200
+wrong password,alice@example.com,wrong-pass,401
+unknown user,nobody@example.com,alice-pass,401
+empty password,alice@example.com,,401
+email in capitals,ALICE@EXAMPLE.COM,alice-pass,401

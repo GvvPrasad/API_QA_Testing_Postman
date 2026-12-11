@@ -1,0 +1,10 @@
+case,title,author,price,genre,isbn,expectedStatus
+valid minimal,Data Book A,Author A,10,tech,,201
+price lower boundary,Data Book B,Author A,0.01,tech,,201
+price zero,Data Book C,Author A,0,tech,,422
+price upper boundary,Data Book D,Author A,1000,tech,,201
+price above maximum,Data Book E,Author A,1000.01,tech,,422
+unknown genre,Data Book F,Author A,10,poetry,,422
+short isbn,Data Book G,Author A,10,tech,12345,422
+valid isbn,Data Book H,Author A,10,tech,9781234567897,201
+duplicate isbn,Data Book I,Author A,10,tech,9781234567897,409
